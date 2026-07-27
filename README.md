@@ -1,1 +1,0 @@
-# zyora-team6-wanderlust
